@@ -1,0 +1,6 @@
+body { font-family: sans-serif; margin: 16px; color: var(--tg-theme-text-color);
+       background: var(--tg-theme-bg-color); }
+.card { border: 1px solid var(--tg-theme-hint-color); border-radius: 8px;
+        padding: 12px; margin-bottom: 10px; }
+.title { font-weight: bold; font-size: 16px; }
+.meta { font-size: 13px; color: var(--tg-theme-hint-color); }
